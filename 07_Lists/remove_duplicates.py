@@ -1,0 +1,6 @@
+lst=list(map(int,input("Enter numbers:").split()))
+result=[]
+for num in lst:
+  if num not in result:
+    result.append(num)
+print("After removing duplicates:",result)
